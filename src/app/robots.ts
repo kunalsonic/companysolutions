@@ -11,10 +11,12 @@ export default function robots(): MetadataRoute.Robots {
       {
         userAgent: "Googlebot",
         allow: "/",
+        disallow: ["/api/"],
       },
       {
         userAgent: "Bingbot",
         allow: "/",
+        disallow: ["/api/"],
       },
     ],
     sitemap: "https://www.companysolutions.in/sitemap.xml",
