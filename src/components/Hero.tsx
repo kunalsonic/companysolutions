@@ -2,6 +2,7 @@
 
 import { useState } from "react";
 import { CheckCircle2, ShieldCheck, Star, ArrowRight, Zap, Sparkles } from "lucide-react";
+import { trackLeadSubmission, trackContactClick } from "@/lib/analytics";
 
 export default function Hero() {
   const [formData, setFormData] = useState({
@@ -20,7 +21,7 @@ export default function Hero() {
     setLoading(true);
 
     try {
-      await fetch("/api/lead", {
+      const res = await fetch("/api/lead", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({
@@ -30,6 +31,13 @@ export default function Hero() {
           state: formData.city,
         }),
       });
+      if (res.ok) {
+        trackLeadSubmission({
+          service: formData.service,
+          source: "hero_quote_form",
+          city: formData.city,
+        });
+      }
     } catch (err) {
       console.error("Lead submission error:", err);
     } finally {
@@ -158,6 +166,7 @@ export default function Hero() {
                     href={`https://wa.me/917340743407?text=Hello%20Company%20Solutions,%20I%20just%20submitted%20inquiry%20for%20${encodeURIComponent(formData.service)}.%20Name:%20${encodeURIComponent(formData.name)}`}
                     target="_blank"
                     rel="noopener noreferrer"
+                    onClick={() => trackContactClick("whatsapp", "hero_form_success")}
                     className="inline-flex items-center justify-center gap-2 w-full py-3 px-4 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-semibold text-sm transition-colors mt-2"
                   >
                     <span>Instant WhatsApp Connect</span>

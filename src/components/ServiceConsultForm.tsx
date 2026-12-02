@@ -2,6 +2,7 @@
 
 import { useState } from "react";
 import { ArrowRight, ShieldCheck, CheckCircle2 } from "lucide-react";
+import { trackLeadSubmission, trackContactClick } from "@/lib/analytics";
 
 interface ServiceConsultFormProps {
   serviceName: string;
@@ -55,7 +56,7 @@ export default function ServiceConsultForm({
     setLoading(true);
 
     try {
-      await fetch("/api/lead", {
+      const res = await fetch("/api/lead", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({
@@ -66,6 +67,13 @@ export default function ServiceConsultForm({
           proposedName: formData.proposedName,
         }),
       });
+      if (res.ok) {
+        trackLeadSubmission({
+          service: serviceName,
+          source: "service_consult_form",
+          city: formData.state,
+        });
+      }
     } catch (err) {
       console.error("Lead submission error:", err);
     } finally {
@@ -101,6 +109,7 @@ export default function ServiceConsultForm({
             href={`https://wa.me/917340743407?text=Hello%20Company%20Solutions,%20I%20just%20submitted%20an%20inquiry%20for%20${encodeURIComponent(serviceName)}.%20Name:%20${encodeURIComponent(formData.fullName)}`}
             target="_blank"
             rel="noopener noreferrer"
+            onClick={() => trackContactClick("whatsapp", "service_form_success")}
             className="inline-flex items-center justify-center gap-2 w-full py-3 px-4 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-semibold text-xs transition-colors mt-2"
           >
             <span>Connect on WhatsApp Now</span>

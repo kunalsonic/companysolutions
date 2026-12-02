@@ -1,6 +1,7 @@
 "use client";
 
 import { MessageCircle, Phone } from "lucide-react";
+import { trackContactClick } from "@/lib/analytics";
 
 export default function FloatingActions() {
   return (
@@ -11,8 +12,9 @@ export default function FloatingActions() {
           href="https://wa.me/917340743407?text=Hello%20Company%20Solutions,%20I%20want%20to%20register%20my%20company%20in%20India.%20Please%20help."
           target="_blank"
           rel="noopener noreferrer"
+          onClick={() => trackContactClick("whatsapp", "floating_fab")}
           className="group relative flex items-center justify-center w-14 h-14 bg-emerald-500 hover:bg-emerald-600 text-white rounded-full shadow-2xl shadow-emerald-500/50 hover:scale-110 active:scale-95 transition-all"
-          aria-label="Chat with Company Secretary on WhatsApp"
+          aria-label="Chat with Advisor on WhatsApp"
         >
           <span className="absolute -top-1 -right-1 w-3.5 h-3.5 bg-emerald-400 rounded-full animate-ping"></span>
           <span className="absolute -top-1 -right-1 w-3.5 h-3.5 bg-emerald-400 border-2 border-white rounded-full"></span>
@@ -29,6 +31,7 @@ export default function FloatingActions() {
       <nav aria-label="Mobile quick actions" className="lg:hidden fixed bottom-0 left-0 right-0 z-40 bg-white/95 backdrop-blur-md border-t border-slate-200 px-4 py-2.5 flex items-center gap-3 shadow-2xl">
         <a
           href="tel:+917340743407"
+          onClick={() => trackContactClick("call", "mobile_sticky_bar")}
           className="flex-1 flex items-center justify-center gap-2 py-2.5 px-4 rounded-xl bg-slate-900 text-white font-bold text-xs"
         >
           <Phone className="w-4 h-4 text-emerald-400" />
@@ -38,6 +41,7 @@ export default function FloatingActions() {
           href="https://wa.me/917340743407?text=Hello%20Company%20Solutions,%20I%20am%20interested%20in%20company%20registration"
           target="_blank"
           rel="noopener noreferrer"
+          onClick={() => trackContactClick("whatsapp", "mobile_sticky_bar")}
           className="flex-1 flex items-center justify-center gap-2 py-2.5 px-4 rounded-xl bg-emerald-600 text-white font-bold text-xs"
         >
           <MessageCircle className="w-4 h-4" />

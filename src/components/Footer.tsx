@@ -3,6 +3,7 @@
 import Link from "next/link";
 import Image from "next/image";
 import { Phone, Mail, MapPin, ArrowRight } from "lucide-react";
+import { trackContactClick } from "@/lib/analytics";
 
 export default function Footer() {
   return (
@@ -22,6 +23,7 @@ export default function Footer() {
           <div className="flex flex-wrap items-center justify-center gap-3">
             <a
               href="tel:+917340743407"
+              onClick={() => trackContactClick("call", "footer_banner")}
               className="px-5 py-3 rounded-xl bg-white text-slate-900 font-bold text-sm hover:bg-slate-100 transition-colors shadow-lg"
             >
               Call: +91 73407 43407
@@ -30,6 +32,7 @@ export default function Footer() {
               href="https://wa.me/917340743407?text=Hi%20Company%20Solutions,%20I%20want%20to%20register%20my%20company"
               target="_blank"
               rel="noopener noreferrer"
+              onClick={() => trackContactClick("whatsapp", "footer_banner")}
               className="px-5 py-3 rounded-xl bg-emerald-600 text-white font-bold text-sm hover:bg-emerald-500 transition-colors shadow-lg shadow-emerald-600/30"
             >
               WhatsApp Support
@@ -213,6 +216,11 @@ export default function Footer() {
                 </Link>
               </li>
               <li>
+                <Link href="/company-registration-panchkula" className="hover:text-white transition-colors text-blue-400 font-medium">
+                  Company Registration Panchkula
+                </Link>
+              </li>
+              <li>
                 <Link href="#services" className="hover:text-white transition-colors">
                   Pan-India Legal Support
                 </Link>
@@ -232,12 +240,12 @@ export default function Footer() {
         {/* Copyright */}
         <div className="mt-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-[11px] text-slate-500 border-t border-slate-900 pt-6">
           <p>&copy; 2026 Company Solutions. All Rights Reserved.</p>
-          <div className="flex gap-4">
-            <Link href="/blog" className="hover:text-slate-400">Knowledge Hub & Blog</Link>
-            <Link href="#contact" className="hover:text-slate-400">Privacy Policy</Link>
-            <Link href="#contact" className="hover:text-slate-400">Terms of Service</Link>
-            <Link href="#contact" className="hover:text-slate-400">Refund Policy</Link>
-            <Link href="#contact" className="hover:text-slate-400">Sitemap</Link>
+          <div className="flex flex-wrap justify-center gap-4">
+            <Link href="/blog" className="hover:text-slate-300 transition-colors">Knowledge Hub &amp; Blog</Link>
+            <Link href="/privacy-policy" className="hover:text-slate-300 transition-colors">Privacy Policy</Link>
+            <Link href="/terms-of-service" className="hover:text-slate-300 transition-colors">Terms of Service</Link>
+            <Link href="/refund-policy" className="hover:text-slate-300 transition-colors">Refund Policy</Link>
+            <a href="/sitemap.xml" className="hover:text-slate-300 transition-colors">Sitemap</a>
           </div>
         </div>
 

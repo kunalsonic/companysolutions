@@ -139,7 +139,7 @@ export default function RootLayout({
   return (
     <html lang="en" className={`${dmSans.variable} font-sans scroll-smooth`}>
       <head>
-        {/* Google Analytics Tag */}
+        {/* Google Analytics & Google Ads Global Site Tag */}
         <Script
           src="https://www.googletagmanager.com/gtag/js?id=G-CQEKQSJ7QN"
           strategy="afterInteractive"
@@ -150,6 +150,7 @@ export default function RootLayout({
             function gtag(){dataLayer.push(arguments);}
             gtag('js', new Date());
             gtag('config', 'G-CQEKQSJ7QN');
+            ${process.env.NEXT_PUBLIC_GOOGLE_ADS_ID ? `gtag('config', '${process.env.NEXT_PUBLIC_GOOGLE_ADS_ID}');` : ""}
           `}
         </Script>
         <script

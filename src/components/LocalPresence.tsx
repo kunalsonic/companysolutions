@@ -21,7 +21,7 @@ export default function LocalPresence() {
     {
       city: "Panchkula",
       info: "Sector 5, 8, 20, MDC Sector 4 & Industrial Area",
-      href: "/services/company-registration",
+      href: "/company-registration-panchkula",
     },
     {
       city: "Kharar & New Chandigarh",
