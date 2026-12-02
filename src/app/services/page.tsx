@@ -274,7 +274,7 @@ export default function ServicesDirectoryPage() {
           name: "MSME / Udyam Registration",
           badge: "Priority Lending",
           badgeColor: "bg-emerald-50 text-emerald-700 border-emerald-200",
-          desc: "Official Micro, Small, and Medium Enterprises registration for priority banking and subsidies.",
+          desc: "MSME Udyam classification and advisory for priority banking and enterprise benefits.",
           features: ["Instant digital Udyam Certificate", "Collateral-free bank loans eligibility", "Protection against delayed payments"],
           deepLink: "#",
         },

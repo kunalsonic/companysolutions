@@ -236,7 +236,7 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
                 {post.serviceTarget && (
                   <div className="bg-gradient-to-br from-blue-50 to-indigo-50/50 p-6 rounded-3xl border border-blue-200/90 space-y-3">
                     <span className="text-[10px] uppercase font-bold text-blue-700 tracking-wider">
-                      Official Service
+                      Advisory Service
                     </span>
                     <h4 className="font-bold text-sm text-slate-900 leading-snug">
                       {post.serviceTarget.title}

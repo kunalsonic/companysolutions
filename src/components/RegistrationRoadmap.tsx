@@ -26,8 +26,8 @@ export default function RegistrationRoadmap() {
       title: "SPICe+ Part B Filing",
       timeline: "1 Day",
       description:
-        "Comprehensive filing on MCA V3 portal covering DIN allotment, Certificate of Incorporation, PAN, TAN, EPFO, ESIC, and corporate bank account opening.",
-      deliverable: "MCA Government Submission Receipt",
+        "Comprehensive filing on MCA V3 portal covering DIN allotment, incorporation, tax registrations, EPFO, ESIC, and corporate bank account advisory.",
+      deliverable: "CS-Filed SPICe+ Acknowledgment",
     },
     {
       step: "04",
@@ -35,8 +35,8 @@ export default function RegistrationRoadmap() {
       title: "Certificate of Incorporation",
       timeline: "5 – 7 Days",
       description:
-        "The Registrar of Companies (ROC) issues your official Certificate of Incorporation with your unique 21-digit CIN, PAN, and TAN cards.",
-      deliverable: "Official COI, CIN, PAN & TAN",
+        "Upon statutory approval, you receive your digital Certificate of Incorporation along with your unique 21-digit CIN and corporate tax records.",
+      deliverable: "Complete Incorporation & Tax Kit",
     },
   ];
 

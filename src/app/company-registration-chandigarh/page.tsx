@@ -197,7 +197,7 @@ export default function CompanyRegistrationChandigarhPage() {
               </p>
               
               <div className="p-4 bg-slate-50 rounded-2xl border border-slate-200 space-y-2">
-                <div className="text-xs font-bold uppercase text-slate-500 tracking-wider">Official ROC Address:</div>
+                <div className="text-xs font-bold uppercase text-slate-500 tracking-wider">ROC Jurisdiction:</div>
                 <div className="text-sm font-semibold text-slate-900">
                   Registrar of Companies (ROC), Punjab & Chandigarh
                 </div>
@@ -254,7 +254,7 @@ export default function CompanyRegistrationChandigarhPage() {
             {[
               {
                 title: "Certificate of Incorporation (COI)",
-                desc: "Official birth certificate of your company with Corporate Identification Number (CIN) issued by MCA.",
+                desc: "Statutory corporate incorporation record with unique 21-digit Corporate Identification Number (CIN).",
               },
               {
                 title: "2x Class-3 Digital Signatures (DSC)",

@@ -74,9 +74,9 @@ export default function Hero() {
 
             {/* Subtitle */}
             <p className="text-base sm:text-lg text-slate-300 max-w-2xl mx-auto lg:mx-0 font-normal leading-relaxed">
-              End-to-end online company registration and secretarial compliance managed by{" "}
-              <strong className="text-white font-semibold">experienced professionals</strong>. 
-              From name approval to incorporation, PAN, TAN, and bank account setup—completely hassle-free.
+              End-to-end online business incorporation and secretarial advisory managed by{" "}
+              <strong className="text-white font-semibold">experienced Company Secretaries &amp; CAs</strong>. 
+              From entity structuring and name reservation to complete corporate setup and compliance—hassle-free.
             </p>
 
             {/* Feature Highlights Grid */}
@@ -94,7 +94,7 @@ export default function Hero() {
                   <ShieldCheck className="w-4 h-4 shrink-0" />
                   <span>MCA Compliant</span>
                 </div>
-                <p className="text-xs text-slate-400 mt-1">Official SPICe+ MCA filing</p>
+                <p className="text-xs text-slate-400 mt-1">CS-guided SPICe+ filing</p>
               </div>
 
               <div className="bg-slate-800/60 backdrop-blur-sm border border-slate-700/60 p-3.5 rounded-xl col-span-2 sm:col-span-1">

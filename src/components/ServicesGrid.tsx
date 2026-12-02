@@ -231,7 +231,7 @@ export default function ServicesGrid() {
           "Preparation of Rent Agreement & NOC from Landlord",
           "Filing of Form INC-22 with electricity/utility bill proofs",
           "Regional Director (RD) approval for inter-state shifts",
-          "Official update on MCA master data and GST certificate",
+          "Updated MCA master records and GST profile compliance",
         ],
         pageUrl: "#",
         quoteService: "Director & Company Changes",
@@ -331,7 +331,7 @@ export default function ServicesGrid() {
         badge: "Govt Benefits",
         badgeColor: "bg-blue-700 text-white",
         features: [
-          "Free registration on official Udyam MSME portal",
+          "MSME Udyam classification & filing assistance",
           "Priority bank lending benefits & lower interest rates",
           "50% government fee discount on Trademark filing for MSMEs",
           "Directorate General of Foreign Trade (DGFT) IEC generation",

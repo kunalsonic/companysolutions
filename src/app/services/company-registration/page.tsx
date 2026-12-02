@@ -287,7 +287,7 @@ export default function CompanyRegistrationPage() {
                 num: "Step 4",
                 title: "COI, PAN & TAN Issued",
                 time: "Days 7–10",
-                details: "The Registrar of Companies (ROC) issues your official Certificate of Incorporation containing CIN, PAN, and TAN.",
+                details: "Upon statutory approval, the Registrar of Companies (ROC) issues your Certificate of Incorporation containing CIN, PAN, and TAN.",
               },
             ].map((st, i) => (
               <div key={i} className="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm flex flex-col justify-between">

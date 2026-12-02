@@ -46,7 +46,7 @@ export default function TrademarkRegistrationPage() {
   const tmFaqs = [
     {
       q: "When can I legally start using the ™ (TM) symbol?",
-      a: "You can start using the ™ symbol immediately after our legal team submits your TM-A application on the IP India portal and obtains the official government filing receipt (typically within 24 hours of document submission).",
+      a: "You can start using the ™ symbol immediately after our team submits your TM-A application on the IP India portal and receives the filing acknowledgment receipt (typically within 24 hours of document submission).",
     },
     {
       q: "What is the difference between ™ and ® symbols?",
@@ -138,7 +138,7 @@ export default function TrademarkRegistrationPage() {
               </h1>
 
               <p className="text-base sm:text-lg text-slate-300 leading-relaxed font-normal">
-                Don&apos;t let competitors copy your hard-earned brand name, logo, or tagline. Secure exclusive nationwide ownership with official trademark registration under the Trade Marks Act, 1999.
+                Don&apos;t let competitors copy your hard-earned brand name, logo, or tagline. Secure nationwide brand protection with trademark advisory and filing under the Trade Marks Act, 1999.
               </p>
 
               {/* Core Deliverables Checklist */}
