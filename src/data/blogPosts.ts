@@ -200,4 +200,94 @@ export const blogPosts: BlogPost[] = [
       },
     ],
   },
+  {
+    slug: "residential-vs-commercial-address-company-registration-chandigarh-mohali",
+    title: "Residential vs Commercial Address for Company Registration in Chandigarh, Mohali & Zirakpur",
+    excerpt:
+      "Can you register a Private Limited Company or LLP using a home or rented flat in Tricity? Here are the exact registered office rules, NOC requirements, and documents needed.",
+    category: "Local Guide",
+    readTime: "5 min read",
+    publishedAt: "2026-12-19",
+    author: {
+      name: "Company Solutions Advisory Desk",
+      role: "Regional Corporate Advisory",
+    },
+    keywords: [
+      "residential address company registration chandigarh",
+      "home address pvt ltd mohali",
+      "registered office noc format zirakpur",
+      "company registration address proof panchkula",
+    ],
+    serviceTarget: {
+      title: "Company Registration in Chandigarh, Mohali & Zirakpur",
+      description:
+        "Start your Private Limited Company, LLP, or OPC using your home or office address anywhere in Tricity. Get document verification, NOC drafting, and online filing support.",
+      href: "/company-registration-mohali",
+      badge: "Tricity Registered Office Guide",
+      ctaText: "Consult Our Tricity Advisory Team",
+    },
+    content: [
+      {
+        heading: "1. Is a Residential Address Allowed for Incorporation?",
+        body: "Yes. Under the Companies Act, 2013, a residential house, flat, or rented apartment in Chandigarh, Mohali (SAS Nagar), Zirakpur, Panchkula, or Kharar can be used as a company's registered office during incorporation. You do not need to lease a commercial SCO or IT Park office before starting out.",
+      },
+      {
+        heading: "2. Exact Documents Required (Owned vs Rented Property)",
+        body: "For any registered office address in Tricity, you need: 1) A recent utility bill (electricity, water, or gas bill) not older than 2 months showing the complete address and owner's name, 2) A signed No Objection Certificate (NOC) from the property owner allowing the company to use the premises as its registered office, and 3) A rent or lease agreement copy if the property is rented.",
+      },
+      {
+        heading: "3. When Should You Upgrade to a Commercial Office?",
+        body: "Many early-stage founders start from home addresses in areas like Sector 34 or 35 Chandigarh, Phase 3B2 or Aerocity Mohali, VIP Road or Dhakoli in Zirakpur, and Sector 20 Panchkula. Once you hire a full team, apply for certain commercial licenses, or lease space in IT Park Chandigarh, Phase 8B Mohali, or Bestech Business Towers, you can shift your registered office anytime by filing Form INC-22.",
+      },
+      {
+        heading: "4. Important Rule for GST & Banking Verification",
+        body: "While MCA accepts residential addresses easily, bank field verification officers and GST inspectors may visit the premises to confirm a name board displaying your company name and address. Make sure the owner consents to receiving statutory mail and keeping a simple business signage plaque at the entrance.",
+      },
+    ],
+  },
+  {
+    slug: "punjab-haryana-chandigarh-stamp-duty-roc-jurisdiction-guide",
+    title: "Punjab vs Haryana vs Chandigarh UT: ROC Jurisdiction & Stamp Duty Guide for New Companies",
+    excerpt:
+      "Registering in Mohali, Zirakpur, Chandigarh, or Panchkula? Understand how three different jurisdictions affect your ROC office, stamp duty rules, and post-incorporation setup.",
+    category: "Local Guide",
+    readTime: "6 min read",
+    publishedAt: "2026-12-19",
+    author: {
+      name: "Advisory Team",
+      role: "Corporate Compliance Specialists",
+    },
+    keywords: [
+      "punjab vs haryana stamp duty company registration",
+      "roc jurisdiction chandigarh mohali panchkula",
+      "company registration rules zirakpur panchkula",
+      "tricity startup incorporation guide",
+    ],
+    serviceTarget: {
+      title: "Private Limited & LLP Setup Across Chandigarh Tricity",
+      description:
+        "Get an accurate, state-specific custom quotation covering stamp duty, documentation, and filing support for Chandigarh UT, Mohali, Zirakpur, or Panchkula.",
+      href: "/services/company-registration",
+      badge: "State-Specific Advisory",
+      ctaText: "Request Custom Tricity Quote",
+    },
+    content: [
+      {
+        heading: "1. Why Tricity Has Two Different ROC Jurisdictions",
+        body: "Although Chandigarh, Mohali, Zirakpur, and Panchkula function as one connected business hub, they sit across three separate statutory territories. Companies registered in Chandigarh UT, Mohali (SAS Nagar), and Zirakpur (Punjab) fall under the Registrar of Companies (ROC), Punjab & Chandigarh. Companies registered in Panchkula (Haryana) fall under the Registrar of Companies (ROC), Delhi & Haryana.",
+      },
+      {
+        heading: "2. How Stamp Duty Varies by Location",
+        body: "Stamp duty on the Memorandum of Association (MOA) and Articles of Association (AOA) is governed by each territory's own stamp schedule and depends on your authorized share capital. Because Chandigarh UT, Punjab, and Haryana each calculate stamp duty differently, choosing your registered office location impacts your upfront incorporation outlay.",
+      },
+      {
+        heading: "3. Local Tax & Commercial Registrations After Incorporation",
+        body: "Your registered office state also determines your state GST jurisdiction and Shops & Commercial Establishments registration. For example, a unit in Phase 8B Mohali or VIP Road Zirakpur registers under Punjab State Tax, a Sector 17 office registers under Chandigarh UT, and a Sector 5 SCO in Panchkula registers under Haryana State Tax.",
+      },
+      {
+        heading: "4. Choosing the Best Tricity Location for Your Business",
+        body: "If you are a remote-first or consulting startup, pick the Tricity address where you already hold clear utility bill and owner NOC documentation—whether home or office. Our advisory team prepares an exact, itemized custom quote comparing your chosen territory before you begin filing.",
+      },
+    ],
+  },
 ];
