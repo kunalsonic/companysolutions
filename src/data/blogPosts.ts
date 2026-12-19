@@ -33,7 +33,7 @@ export const blogPosts: BlogPost[] = [
     readTime: "6 min read",
     publishedAt: "2026-11-10",
     author: {
-      name: "CS Advisory Team",
+      name: "Advisory Team",
       role: "Corporate Secretarial Counsel",
     },
     keywords: [
@@ -44,7 +44,7 @@ export const blogPosts: BlogPost[] = [
     serviceTarget: {
       title: "Private Limited Company Registration Service",
       description:
-        "Get end-to-end incorporation handled by certified Company Secretaries. Includes DSC, DIN, MOA/AOA drafting, SPICe+ MCA filing, PAN, TAN & zero-balance bank account in 7–10 days.",
+        "Get end-to-end incorporation handled by experienced corporate advisors. Includes DSC, DIN, MOA/AOA drafting, SPICe+ MCA filing, PAN, TAN & zero-balance bank account in 7–10 days.",
       href: "/services/company-registration",
       badge: "100% Online Incorporation",
       ctaText: "View Registration Package & Get Quote",
@@ -121,7 +121,7 @@ export const blogPosts: BlogPost[] = [
     readTime: "7 min read",
     publishedAt: "2026-10-28",
     author: {
-      name: "CS Advisory Team",
+      name: "Advisory Team",
       role: "Corporate Secretarial Counsel",
     },
     keywords: [
@@ -132,7 +132,7 @@ export const blogPosts: BlogPost[] = [
     serviceTarget: {
       title: "LLP (Limited Liability Partnership) Registration Service",
       description:
-        "Low annual compliance, zero mandatory audit up to ₹40L turnover, and tax-free profit distributions. Let our CS team draft your partnership deed and file FiLLiP with the MCA.",
+        "Low annual compliance, zero mandatory audit up to ₹40L turnover, and tax-free profit distributions. Let our team draft your partnership deed and file FiLLiP with the MCA.",
       href: "/services/llp-registration",
       badge: "Low Compliance Entity",
       ctaText: "View LLP Registration Package",
@@ -144,7 +144,7 @@ export const blogPosts: BlogPost[] = [
       },
       {
         heading: "2. Statutory Audit & Annual Compliance Costs",
-        body: "The biggest advantage of an LLP is that statutory audit is NOT mandatory unless annual turnover exceeds ₹40 Lakhs or capital contribution exceeds ₹25 Lakhs. For a Pvt Ltd company, annual audit by an independent Chartered Accountant is mandatory from Year 1 regardless of revenue.",
+        body: "The biggest advantage of an LLP is that statutory audit is NOT mandatory unless annual turnover exceeds ₹40 Lakhs or capital contribution exceeds ₹25 Lakhs. For a Pvt Ltd company, annual statutory audit is mandatory from Year 1 regardless of revenue.",
       },
       {
         heading: "3. Taxation & Profit Extraction",
@@ -166,7 +166,7 @@ export const blogPosts: BlogPost[] = [
     publishedAt: "2026-10-15",
     author: {
       name: "Secretarial Compliance Desk",
-      role: "Practicing Company Secretaries",
+      role: "Corporate Compliance Specialists",
     },
     keywords: [
       "annual roc compliance checklist",
@@ -176,7 +176,7 @@ export const blogPosts: BlogPost[] = [
     serviceTarget: {
       title: "Annual ROC Filing & Secretarial Compliance Service",
       description:
-        "Prevent ₹100/day MCA fines. End-to-end preparation & filing of Form AOC-4, MGT-7, Director DIR-3 KYC, and statutory registers handled by practicing Company Secretaries.",
+        "Prevent ₹100/day MCA fines. End-to-end preparation & filing of Form AOC-4, MGT-7, Director DIR-3 KYC, and statutory registers handled by our experienced compliance team.",
       href: "/services/annual-compliance",
       badge: "Mandatory Annual Compliance",
       ctaText: "View Annual ROC Filing Packages",

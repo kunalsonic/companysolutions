@@ -18,11 +18,11 @@ export default function TrustBar() {
       icon: Award,
       value: "100%",
       label: "Statutory Compliance",
-      subtext: "By certified CS & CA professionals",
+      subtext: "By experienced corporate advisors",
     },
     {
       icon: Headphones,
-      value: "Dedicated CS",
+      value: "Dedicated",
       label: "Personal Advisor",
       subtext: "One-on-one direct phone support",
     },
@@ -70,7 +70,7 @@ export default function TrustBar() {
           </div>
           <div className="flex items-center gap-2">
             <CheckCircle className="w-4 h-4 text-emerald-600" />
-            <span>Drafting of MOA & AOA by Company Secretaries</span>
+            <span>Drafting of MOA &amp; AOA by our advisory team</span>
           </div>
           <div className="flex items-center gap-2">
             <CheckCircle className="w-4 h-4 text-emerald-600" />

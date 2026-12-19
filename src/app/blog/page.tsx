@@ -6,7 +6,7 @@ import { BookOpen, Clock, Calendar, ArrowRight, User, Sparkles, ChevronRight, Ta
 export const metadata: Metadata = {
   title: "Corporate Law, Company Registration & Compliance Blog | Company Solutions",
   description:
-    "In-depth legal guides, incorporation checklists, and ROC compliance updates for Indian startups and entrepreneurs. Written by certified Company Secretaries.",
+    "In-depth legal guides, incorporation checklists, and ROC compliance updates for Indian startups and entrepreneurs. Written by our experienced advisory team.",
   keywords: [
     "company registration blog",
     "startup legal guide india",
@@ -47,7 +47,7 @@ export default function BlogIndexPage() {
           </h1>
 
           <p className="text-base text-slate-300 mt-4 leading-relaxed font-normal">
-            Actionable insights, step-by-step guides, and regulatory updates from practicing Company Secretaries and legal advisors to help your business stay ahead.
+            Actionable insights, step-by-step guides, and regulatory updates from experienced corporate advisors to help your business stay ahead.
           </p>
         </div>
       </section>
@@ -123,7 +123,7 @@ export default function BlogIndexPage() {
                       rel="noopener noreferrer"
                       className="text-xs font-semibold text-emerald-400 hover:text-emerald-300 flex items-center gap-1.5"
                     >
-                      <span>Consult with our CS team</span>
+                      <span>Consult with our advisory team</span>
                       <ArrowRight className="w-3.5 h-3.5" />
                     </a>
                   </div>
@@ -184,7 +184,7 @@ export default function BlogIndexPage() {
             <div className="space-y-2 text-center md:text-left">
               <h3 className="text-xl font-bold">Have a specific legal question for your startup?</h3>
               <p className="text-xs text-slate-300 max-w-lg">
-                Speak directly with our Company Secretaries in Zirakpur / Mohali. We provide tailored advisory for company registration, ROC filings, and trademark disputes.
+                Speak directly with our advisory team in Zirakpur / Mohali. We provide tailored advisory for company registration, ROC filings, and trademark matters.
               </p>
             </div>
             <a

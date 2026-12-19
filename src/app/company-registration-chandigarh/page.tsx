@@ -21,15 +21,15 @@ import {
 export const metadata: Metadata = {
   title: "Company Registration in Chandigarh | Pvt Ltd & LLP Advisory | Company Solutions",
   description:
-    "Fast, paperless company registration (Pvt Ltd, LLP, OPC) in Chandigarh with certified CS & CA advisors. Complete MCA SPICe+ filing under ROC Punjab & Chandigarh (Corporate Bhawan, Sector 27-B). Call +91 73407 43407.",
+    "Fast, paperless company registration (Pvt Ltd, LLP, OPC) in Chandigarh with experienced corporate advisors. Complete MCA SPICe+ filing under ROC Punjab & Chandigarh (Corporate Bhawan, Sector 27-B). Call +91 73407 43407.",
   keywords: [
     "company registration in chandigarh",
     "private limited company registration chandigarh",
     "llp registration chandigarh",
     "roc chandigarh registration",
-    "company secretary in chandigarh",
+    "corporate advisors in chandigarh",
     "startup registration chandigarh it park",
-    "ca in chandigarh for company incorporation",
+    "company incorporation consultants chandigarh",
   ],
   alternates: {
     canonical: "/company-registration-chandigarh",
@@ -54,7 +54,7 @@ export default function CompanyRegistrationChandigarhPage() {
     },
     {
       q: "How long does it take to register a Private Limited Company in Chandigarh?",
-      a: "With complete KYC documents, name approval via RUN takes 1–2 business days, and complete MCA incorporation certificate issuance takes 5–7 business days through our fast-track CS filing desk.",
+      a: "With complete KYC documents, name approval via RUN takes 1–2 business days, and complete MCA incorporation certificate issuance takes 5–7 business days through our fast-track filing desk.",
     },
     {
       q: "What are the stamp duty charges for company incorporation in Chandigarh?",

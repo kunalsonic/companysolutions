@@ -21,7 +21,7 @@ import {
 export const metadata: Metadata = {
   title: "Trademark Registration in India | Online Brand Protection | Company Solutions",
   description:
-    "Protect your brand name, logo, and slogan legally. File Form TM-A with the Indian Trademark Registry and use the ™ symbol within 24 hours. Full objection & CS support.",
+    "Protect your brand name, logo, and slogan legally. File Form TM-A with the Indian Trademark Registry and use the ™ symbol within 24 hours. Full objection & advisory support.",
   keywords: [
     "trademark registration in india",
     "online trademark filing",

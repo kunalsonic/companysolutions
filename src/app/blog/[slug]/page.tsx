@@ -113,7 +113,7 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
 
           <div className="pt-4 flex items-center gap-3 border-t border-slate-800 text-xs">
             <div className="w-9 h-9 rounded-full bg-blue-600 flex items-center justify-center font-bold text-white">
-              CS
+              <ShieldCheck className="w-5 h-5" />
             </div>
             <div>
               <div className="font-bold text-white flex items-center gap-1.5">
@@ -190,7 +190,7 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
               {/* Author Bio Box */}
               <div className="mt-12 bg-slate-50 rounded-2xl p-6 border border-slate-200 flex items-start gap-4">
                 <div className="w-12 h-12 rounded-xl bg-blue-600 text-white flex items-center justify-center font-black text-sm shrink-0">
-                  CS
+                  <ShieldCheck className="w-6 h-6" />
                 </div>
                 <div className="space-y-1">
                   <div className="flex items-center gap-2">
@@ -242,7 +242,7 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
                       {post.serviceTarget.title}
                     </h4>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      Handled 100% online by certified Company Secretaries & corporate advisors.
+                      Handled 100% online by experienced corporate advisors.
                     </p>
                     <Link
                       href={post.serviceTarget.href}
@@ -256,7 +256,7 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
 
                 <ServiceConsultForm
                   serviceName={`Inquiry from: ${post.title}`}
-                  badgeText="Talk with Company Secretary"
+                  badgeText="Talk with Corporate Advisor"
                   buttonText="Request Custom Consultation"
                   accentColor="blue"
                 />

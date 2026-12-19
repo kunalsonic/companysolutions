@@ -39,7 +39,7 @@ export default function TermsOfServicePage() {
           <section className="space-y-2">
             <h2 className="text-lg font-bold text-slate-900">1. Nature of Services & Non-Government Disclaimer</h2>
             <p>
-              Company Solutions is a private corporate advisory and secretarial consultancy practice located at 401, Ground Floor, Savitry Tower, VIP Road, Zirakpur, Mohali, Punjab 140603. We assist clients with documentation, drafting, and online filings before statutory authorities through qualified Company Secretaries, Chartered Accountants, and professionals. We are not a government department or an official portal of the Ministry of Corporate Affairs (MCA).
+              Company Solutions is a private corporate advisory and secretarial consultancy practice located at 401, Ground Floor, Savitry Tower, VIP Road, Zirakpur, Mohali, Punjab 140603. We assist clients with documentation, drafting, and online filings before statutory authorities through experienced professionals. We are not a government department or an official portal of the Ministry of Corporate Affairs (MCA).
             </p>
           </section>
 

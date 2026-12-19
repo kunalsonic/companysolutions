@@ -223,7 +223,7 @@ export default function Navbar() {
                         <FileSpreadsheet className="w-4 h-4" />
                       </div>
                       <span className="text-xs font-bold uppercase text-slate-900 tracking-wider">
-                        Annual ROC & CS
+                        Annual ROC &amp; Compliance
                       </span>
                     </div>
                     <ul className="space-y-1">

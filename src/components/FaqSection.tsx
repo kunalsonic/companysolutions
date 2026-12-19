@@ -86,7 +86,7 @@ export default function FaqSection() {
             Frequently Asked Questions
           </h2>
           <p className="text-base text-slate-600">
-            Got questions regarding company formation, MCA rules, or legal compliances? Here are answers from our certified Company Secretaries.
+            Got questions regarding company formation, MCA rules, or compliance? Here are answers from our experienced advisory team.
           </p>
         </div>
 
@@ -140,7 +140,7 @@ export default function FaqSection() {
               rel="noopener noreferrer"
               className="inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-semibold text-xs transition-colors"
             >
-              <span>Ask Our CS on WhatsApp</span>
+              <span>Ask Our Advisor on WhatsApp</span>
               <ArrowRight className="w-3.5 h-3.5" />
             </a>
           </div>

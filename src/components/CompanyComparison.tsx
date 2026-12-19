@@ -46,7 +46,7 @@ export default function CompanyComparison() {
     {
       parameter: "Ideal Business Type",
       pvt: "Startups, Tech ventures, Scalable firms",
-      llp: "Consultancies, Agencies, Law/CA firms",
+      llp: "Consultancies, Agencies, Professional firms",
       opc: "Solo entrepreneurs & single creators",
     },
   ];
@@ -118,7 +118,7 @@ export default function CompanyComparison() {
           <div className="space-y-1 text-center sm:text-left">
             <h3 className="text-xl font-bold">Still confused about which structure to register?</h3>
             <p className="text-sm text-blue-200">
-              Speak directly with our Company Secretary. We will analyze your business model and recommend the most tax-efficient structure.
+              Speak directly with our corporate advisor. We will analyze your business model and recommend the most tax-efficient structure.
             </p>
           </div>
           <a

@@ -61,7 +61,7 @@ export default function Hero() {
             {/* Top pill */}
             <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-blue-500/15 border border-blue-400/30 text-blue-200 text-xs sm:text-sm font-medium backdrop-blur-sm">
               <Sparkles className="w-4 h-4 text-amber-400" />
-              <span>Private CS &amp; CA Corporate Advisory &bull; Tricity &amp; Pan-India</span>
+              <span>Private Corporate Advisory &bull; Tricity &amp; Pan-India</span>
             </div>
 
             {/* Main Headline */}
@@ -71,12 +71,6 @@ export default function Hero() {
                 7–10 Working Days
               </span>
             </h1>
-
-            {/* Subtitle */}
-            <p className="text-base sm:text-lg text-slate-300 max-w-2xl mx-auto lg:mx-0 font-normal leading-relaxed">
-              100% online business incorporation, secretarial compliance, and trademark advisory led by experienced{" "}
-              <strong className="text-white font-semibold">Company Secretaries &amp; Chartered Accountants</strong>—with zero physical visits required.
-            </p>
 
             {/* Feature Highlights Grid */}
             <div className="grid grid-cols-1 sm:grid-cols-3 gap-3 pt-1 text-left">
@@ -91,7 +85,7 @@ export default function Hero() {
               <div className="bg-white/5 backdrop-blur-sm border border-white/10 p-3.5 rounded-xl hover:bg-white/10 transition-colors">
                 <div className="flex items-center gap-2 text-blue-300 font-semibold text-sm">
                   <ShieldCheck className="w-4 h-4 shrink-0" />
-                  <span>CS &amp; CA Guided</span>
+                  <span>Advisor Guided</span>
                 </div>
                 <p className="text-xs text-slate-400 mt-1">Dedicated Tricity &amp; India desk</p>
               </div>

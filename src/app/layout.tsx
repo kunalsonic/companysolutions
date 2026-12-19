@@ -38,7 +38,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Company Registration & Corporate Legal Compliance Services in India | Company Solutions",
     description:
-      "Register Private Limited, LLP, and OPC companies online with end-to-end guidance from certified Company Secretaries & CAs. 100% paperless.",
+      "Register Private Limited, LLP, and OPC companies online with end-to-end guidance from experienced corporate advisors. 100% paperless.",
     url: "https://companysolutions.in",
     siteName: "Company Solutions",
     locale: "en_IN",

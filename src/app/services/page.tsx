@@ -217,7 +217,7 @@ export default function ServicesDirectoryPage() {
           name: "Statutory Auditor Appointment (ADT-1)",
           badge: "Due in 30 Days",
           badgeColor: "bg-amber-50 text-amber-800 border-amber-200",
-          desc: "Formal electronic appointment of Chartered Accountant auditor for a 5-year tenure.",
+          desc: "Formal electronic appointment of a statutory auditor for a 5-year tenure.",
           features: ["Auditor consent & eligibility certificate", "Board resolution & Form ADT-1 submission", "ROC acknowledgment receipt"],
           deepLink: "/services/annual-compliance",
         },
@@ -473,13 +473,13 @@ export default function ServicesDirectoryPage() {
           <div className="bg-gradient-to-r from-slate-900 via-blue-950 to-slate-900 rounded-3xl p-8 sm:p-10 text-white flex flex-col md:flex-row items-center justify-between gap-6 shadow-2xl border border-slate-800">
             <div className="space-y-2 text-center md:text-left">
               <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-emerald-500/20 text-emerald-300 text-xs font-semibold">
-                Direct Company Secretary Helpline
+                Direct Corporate Advisory Helpline
               </div>
               <h3 className="text-2xl font-bold tracking-tight text-white">
                 Don&apos;t see the exact corporate filing you need?
               </h3>
               <p className="text-xs sm:text-sm text-slate-300 max-w-lg">
-                We handle custom corporate resolutions, NCLT petitions, legal due diligence, and specialized licenses across India. Speak directly with our senior legal counsel.
+                We handle custom corporate resolutions, NCLT petitions, due diligence, and specialized licenses across India. Speak directly with our senior corporate advisor.
               </p>
             </div>
             <div className="flex flex-col sm:flex-row items-center gap-3 shrink-0">

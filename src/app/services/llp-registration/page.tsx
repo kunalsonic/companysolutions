@@ -21,7 +21,7 @@ import {
 export const metadata: Metadata = {
   title: "LLP Registration in India | Limited Liability Partnership | Company Solutions",
   description:
-    "Register your Limited Liability Partnership (LLP) in 8–10 days with expert Company Secretary support. Includes DPIN, DSC, LLP Agreement drafting, FiLLiP MCA filing, and PAN/TAN.",
+    "Register your Limited Liability Partnership (LLP) in 8–10 days with experienced advisor support. Includes DPIN, DSC, LLP Agreement drafting, FiLLiP MCA filing, and PAN/TAN.",
   keywords: [
     "llp registration in india",
     "limited liability partnership registration",
@@ -62,7 +62,7 @@ export default function LlpRegistrationPage() {
     },
     {
       q: "Can a salaried individual or professional become a partner in an LLP?",
-      a: "Yes, subject to their employment contract. Professionals like chartered accountants, lawyers, architects, software consultants, and real estate developers frequently choose LLPs.",
+      a: "Yes, subject to their employment contract. Independent professionals, architects, software consultants, and real estate developers frequently choose LLPs.",
     },
   ];
 
@@ -209,7 +209,7 @@ export default function LlpRegistrationPage() {
               {
                 icon: Percent,
                 title: "No Mandatory Audit",
-                desc: "Unlike Pvt Ltd companies, an LLP requires no statutory CA audit unless annual turnover exceeds ₹40 Lakhs or capital exceeds ₹25 Lakhs.",
+                desc: "Unlike Pvt Ltd companies, an LLP requires no statutory audit unless annual turnover exceeds ₹40 Lakhs or capital exceeds ₹25 Lakhs.",
               },
               {
                 icon: Briefcase,
@@ -294,7 +294,7 @@ export default function LlpRegistrationPage() {
               Frequently Asked Questions on LLP Registration
             </h2>
             <p className="text-slate-600 text-sm">
-              Clear answers from our certified Company Secretaries.
+              Clear answers from our experienced advisory team.
             </p>
           </div>
 
@@ -317,7 +317,7 @@ export default function LlpRegistrationPage() {
             <div className="space-y-1">
               <h3 className="text-xl font-bold">Have Questions About Your Partnership Structure?</h3>
               <p className="text-xs text-emerald-200">
-                Speak directly with our Company Secretary in Zirakpur / Mohali.
+                Speak directly with our corporate advisor in Zirakpur / Mohali.
               </p>
             </div>
             <a

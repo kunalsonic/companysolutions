@@ -22,12 +22,12 @@ import {
 export const metadata: Metadata = {
   title: "Company Registration in Zirakpur | Savitry Tower VIP Road | Company Solutions",
   description:
-    "Fast company registration (Pvt Ltd, LLP, OPC) in Zirakpur with certified CS legal advisors at Savitry Tower, VIP Road. Walk-in or 100% online MCA filings in 7–10 days. Call +91 73407 43407.",
+    "Fast company registration (Pvt Ltd, LLP, OPC) in Zirakpur with experienced corporate advisors at Savitry Tower, VIP Road. Walk-in or 100% online MCA filings in 7–10 days. Call +91 73407 43407.",
   keywords: [
     "company registration in zirakpur",
     "private limited company registration zirakpur",
-    "company secretary in zirakpur",
-    "ca on vip road zirakpur",
+    "corporate advisors in zirakpur",
+    "business consultants vip road zirakpur",
     "savitry tower vip road company registration",
     "llp registration zirakpur",
     "gst registration zirakpur",
@@ -63,7 +63,7 @@ export default function CompanyRegistrationZirakpurPage() {
     },
     {
       q: "What is the cost of company registration in Zirakpur?",
-      a: "Under the MCA SPICe+ initiative, Central Government ROC filing fees are waived for companies with authorized capital up to ₹10 Lakhs. The overall cost only includes Punjab state stamp duty, 2x Digital Signature Certificates (DSC), DIN fees, and our transparent CS drafting fee. We provide an exact written quote with zero hidden charges.",
+      a: "Under the MCA SPICe+ initiative, Central Government ROC filing fees are waived for companies with authorized capital up to ₹10 Lakhs. The overall cost only includes Punjab state stamp duty, 2x Digital Signature Certificates (DSC), DIN fees, and our transparent drafting fee. We provide an exact written quote with zero hidden charges.",
     },
   ];
 
@@ -137,7 +137,7 @@ export default function CompanyRegistrationZirakpurPage() {
               </h1>
 
               <p className="text-slate-300 text-base sm:text-lg leading-relaxed max-w-2xl">
-                Partner with certified Company Secretaries & corporate legal advisors based right here on <strong>VIP Road, Zirakpur</strong>. Fast, paperless MCA company incorporation with complete support from name reservation to bank account opening in <strong>7–10 days</strong>.
+                Partner with experienced corporate advisors based right here on <strong>VIP Road, Zirakpur</strong>. Fast, paperless MCA company incorporation with complete support from name reservation to bank account opening in <strong>7–10 days</strong>.
               </p>
 
               {/* Local Trust Badges */}

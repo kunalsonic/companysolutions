@@ -168,7 +168,7 @@ export default function Footer() {
               </li>
               <li>
                 <Link href="#services" className="hover:text-white transition-colors">
-                  Company Secretary (CS) Retainer
+                  Corporate Compliance Retainer
                 </Link>
               </li>
               <li>
@@ -233,7 +233,7 @@ export default function Footer() {
         {/* Disclaimer */}
         <div className="mt-12 pt-8 border-t border-slate-900 text-[11px] text-slate-500 leading-relaxed">
           <p>
-            <strong>Disclaimer:</strong> Company Solutions (companysolutions.in) is a privately operated corporate legal, secretarial, and compliance advisory firm. We are not a government body or affiliated with the Ministry of Corporate Affairs (MCA), but assist entrepreneurs and corporate entities in obtaining statutory registrations and filings via certified professionals (CS/CA/Advocates) in strict compliance with the Companies Act, 2013 and applicable Indian laws.
+            <strong>Disclaimer:</strong> Company Solutions (companysolutions.in) is a privately operated corporate, secretarial, and compliance advisory firm. We are not a government body or affiliated with the Ministry of Corporate Affairs (MCA), and assist entrepreneurs and corporate entities with business registrations and compliance filings through experienced professionals in compliance with the Companies Act, 2013 and applicable Indian laws.
           </p>
         </div>
 

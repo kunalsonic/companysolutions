@@ -17,7 +17,7 @@ export default function RegistrationRoadmap() {
       title: "Drafting MOA & AOA",
       timeline: "1 Day",
       description:
-        "Our Company Secretaries draft your Memorandum of Association (MOA) and Articles of Association (AOA), including your custom business objects and capital structure.",
+        "Our advisory team drafts your Memorandum of Association (MOA) and Articles of Association (AOA), including your custom business objects and capital structure.",
       deliverable: "Charter Documents (e-MOA & e-AOA)",
     },
     {
@@ -27,7 +27,7 @@ export default function RegistrationRoadmap() {
       timeline: "1 Day",
       description:
         "Comprehensive filing on MCA V3 portal covering DIN allotment, incorporation, tax registrations, EPFO, ESIC, and corporate bank account advisory.",
-      deliverable: "CS-Filed SPICe+ Acknowledgment",
+      deliverable: "Filed SPICe+ Acknowledgment",
     },
     {
       step: "04",

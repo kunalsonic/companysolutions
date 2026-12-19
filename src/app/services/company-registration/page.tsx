@@ -21,7 +21,7 @@ import {
 export const metadata: Metadata = {
   title: "Private Limited Company Registration in India | 100% Online | Company Solutions",
   description:
-    "Register your Private Limited Company in 7–10 days with complete support from certified Company Secretaries. Includes DSC, DIN, MOA/AOA drafting, SPICe+ MCA filing, PAN, TAN & zero-balance bank account.",
+    "Register your Private Limited Company in 7–10 days with complete support from experienced corporate advisors. Includes DSC, DIN, MOA/AOA drafting, SPICe+ MCA filing, PAN, TAN & zero-balance bank account.",
   keywords: [
     "private limited company registration",
     "pvt ltd company registration india",
@@ -29,7 +29,7 @@ export const metadata: Metadata = {
     "company registration chandigarh",
     "register startup india",
     "mca spice+ company incorporation",
-    "company secretary for company registration",
+    "company registration consultants india",
   ],
   alternates: {
     canonical: "/services/company-registration",
@@ -37,7 +37,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Private Limited Company Registration in India | Company Solutions",
     description:
-      "Incorporate your Private Limited Company in 7-10 days with end-to-end guidance from CS & CA professionals. 100% online.",
+      "Incorporate your Private Limited Company in 7-10 days with end-to-end guidance from experienced corporate advisors. 100% online.",
     url: "https://companysolutions.in/services/company-registration",
   },
 };
@@ -142,7 +142,7 @@ export default function CompanyRegistrationPage() {
               </h1>
 
               <p className="text-base sm:text-lg text-slate-300 leading-relaxed font-normal">
-                Launch your startup with India&apos;s most recognized legal business structure. We handle name approval, drafting of MOA & AOA, SPICe+ MCA filing, and post-incorporation setup with complete Company Secretary guidance.
+                Launch your startup with India&apos;s most recognized legal business structure. We handle name approval, drafting of MOA & AOA, SPICe+ MCA filing, and post-incorporation setup with end-to-end advisory guidance.
               </p>
 
               {/* Core Deliverables Checklist */}
@@ -259,7 +259,7 @@ export default function CompanyRegistrationPage() {
               The 4-Stage Incorporation Workflow
             </h2>
             <p className="text-slate-600 text-sm">
-              Our Company Secretaries execute the full statutory procedure on the MCA V3 portal:
+              Our advisory team executes the full statutory procedure on the MCA V3 portal:
             </p>
           </div>
 
@@ -464,7 +464,7 @@ export default function CompanyRegistrationPage() {
               Frequently Asked Questions on Pvt Ltd Registration
             </h2>
             <p className="text-slate-600 text-sm">
-              Common questions answered by our certified Company Secretaries.
+              Common questions answered by our experienced advisory team.
             </p>
           </div>
 

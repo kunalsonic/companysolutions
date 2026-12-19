@@ -14,13 +14,13 @@ import {
 export const metadata: Metadata = {
   title: "Company Registration in Panchkula | Pvt Ltd & LLP Advisory | Company Solutions",
   description:
-    "Fast, paperless company registration (Pvt Ltd, LLP, OPC) in Panchkula with certified CS & CA advisors. Complete MCA SPICe+ filing, Haryana stamp duty guidance, DSC, DIN & PAN in 7–10 days. Call +91 73407 43407.",
+    "Fast, paperless company registration (Pvt Ltd, LLP, OPC) in Panchkula with experienced corporate advisors. Complete MCA SPICe+ filing, Haryana stamp duty guidance, DSC, DIN & PAN in 7–10 days. Call +91 73407 43407.",
   keywords: [
     "company registration in panchkula",
     "private limited company registration panchkula",
     "llp registration panchkula",
-    "company secretary in panchkula",
-    "ca in panchkula for company registration",
+    "corporate advisors in panchkula",
+    "company registration consultants panchkula",
     "gst registration panchkula sector 5",
     "startup registration panchkula haryana",
   ],
@@ -121,7 +121,7 @@ export default function CompanyRegistrationPanchkulaPage() {
               </h1>
 
               <p className="text-slate-300 text-base sm:text-lg leading-relaxed max-w-2xl">
-                Launch your Private Limited Company, LLP, or OPC in Panchkula with experienced Company Secretaries &amp; Chartered Accountants. Complete MCA SPICe+ registration, Haryana stamp duty handling, DSC, DIN, PAN, TAN &amp; bank account setup in{" "}
+                Launch your Private Limited Company, LLP, or OPC in Panchkula with our experienced advisory team. Complete MCA SPICe+ registration, Haryana stamp duty handling, DSC, DIN, PAN, TAN &amp; bank account setup in{" "}
                 <strong>7–10 days</strong>.
               </p>
 
@@ -240,7 +240,7 @@ export default function CompanyRegistrationPanchkulaPage() {
               Choose the Right Corporate Structure
             </h2>
             <p className="text-sm sm:text-base text-slate-600 mt-2">
-              Our certified Company Secretaries guide you to the right entity based on capital, partners, and compliance goals:
+              Our experienced advisors guide you to the right entity based on capital, partners, and compliance goals:
             </p>
           </div>
 

@@ -29,8 +29,8 @@ export const metadata: Metadata = {
     "startup registration mohali it park",
     "it company registration mohali phase 8",
     "llp registration sas nagar mohali",
-    "company secretary in mohali",
-    "best ca in mohali for pvt ltd company",
+    "corporate advisors in mohali",
+    "pvt ltd registration consultants mohali",
   ],
   alternates: {
     canonical: "/company-registration-mohali",
@@ -59,7 +59,7 @@ export default function CompanyRegistrationMohaliPage() {
     },
     {
       q: "How fast can I get a Certificate of Incorporation in Mohali?",
-      a: "With our certified Company Secretaries drafting and vetting your SPICe+ filings, DIN, DSC, and Name Approval (RUN) are processed in parallel, typically achieving full incorporation in 5 to 7 working days.",
+      a: "With our experienced team drafting and vetting your SPICe+ filings, DIN, DSC, and Name Approval (RUN) are processed in parallel, typically achieving full incorporation in 5 to 7 working days.",
     },
     {
       q: "Can Company Solutions assist with GST and trademark registration in Mohali?",
@@ -248,7 +248,7 @@ export default function CompanyRegistrationMohaliPage() {
               Choose the Best Legal Entity for Your Business
             </h2>
             <p className="text-sm sm:text-base text-slate-600 mt-2">
-              Our certified Company Secretaries help you choose the ideal corporate structure based on your growth roadmap:
+              Our experienced advisors help you choose the ideal corporate structure based on your growth roadmap:
             </p>
           </div>
 
@@ -332,7 +332,7 @@ export default function CompanyRegistrationMohaliPage() {
           <div className="mt-12 p-8 bg-gradient-to-r from-blue-600 to-blue-700 rounded-3xl text-white text-center space-y-4 shadow-xl">
             <h3 className="text-2xl font-bold">Register Your Mohali Startup Today</h3>
             <p className="text-sm text-blue-100 max-w-xl mx-auto">
-              Get an exact quotation for state stamp duty, DSC, and MCA filing fees. Talk directly with our senior Company Secretaries.
+              Get an exact quotation for state stamp duty, DSC, and MCA filing fees. Talk directly with our senior corporate advisors.
             </p>
             <div className="pt-2 flex flex-wrap justify-center gap-4">
               <a

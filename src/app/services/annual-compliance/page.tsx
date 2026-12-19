@@ -21,14 +21,14 @@ import {
 export const metadata: Metadata = {
   title: "Annual ROC Compliance & Filing Services in India | Company Solutions",
   description:
-    "Avoid hefty MCA penalties with end-to-end Annual ROC Filings (Form AOC-4, MGT-7, Form 11, Form 8) and Director DIR-3 KYC support by certified Company Secretaries.",
+    "Avoid hefty MCA penalties with end-to-end Annual ROC Filings (Form AOC-4, MGT-7, Form 11, Form 8) and Director DIR-3 KYC support by experienced corporate advisors.",
   keywords: [
     "annual roc compliance services",
     "aoc 4 filing",
     "mgt 7 filing india",
     "dir 3 kyc filing",
     "roc filing consultants mohali",
-    "company secretary for annual compliance",
+    "annual compliance consultants",
     "llp form 11 form 8 filing",
   ],
   alternates: {
@@ -138,7 +138,7 @@ export default function AnnualCompliancePage() {
               </h1>
 
               <p className="text-base sm:text-lg text-slate-300 leading-relaxed font-normal">
-                Protect your company from severe daily fines (₹100/day) and director disqualification. Our practicing Company Secretaries handle your annual returns, financial statements, AGM minutes, and director KYC seamlessly.
+                Protect your company from severe daily fines (₹100/day) and director disqualification. Our compliance team handles your annual returns, financial statements, AGM minutes, and director KYC seamlessly.
               </p>
 
               {/* Core Deliverables Checklist */}
@@ -168,7 +168,7 @@ export default function AnnualCompliancePage() {
                 <span>&bull;</span>
                 <div className="flex items-center gap-1.5">
                   <ShieldCheck className="w-4 h-4 text-emerald-400" />
-                  <span>Handled by Certified Company Secretaries</span>
+                  <span>Handled by Experienced Advisors</span>
                 </div>
               </div>
             </div>
@@ -293,7 +293,7 @@ export default function AnnualCompliancePage() {
               Frequently Asked Questions on Annual ROC Compliance
             </h2>
             <p className="text-slate-600 text-sm">
-              Critical compliance advice from our certified Company Secretaries.
+              Critical compliance advice from our experienced advisory team.
             </p>
           </div>
 
