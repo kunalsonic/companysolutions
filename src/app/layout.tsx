@@ -158,7 +158,7 @@ export default function RootLayout({
           dangerouslySetInnerHTML={{ __html: JSON.stringify(businessSchema) }}
         />
       </head>
-      <body className="min-h-screen flex flex-col bg-white text-slate-900 antialiased selection:bg-blue-600 selection:text-white pb-14 lg:pb-0">
+      <body className={`${dmSans.className} min-h-screen flex flex-col bg-white text-slate-900 antialiased selection:bg-blue-600 selection:text-white pb-14 lg:pb-0`}>
         <Navbar />
         <main className="flex-1">{children}</main>
         <Footer />
