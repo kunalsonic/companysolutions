@@ -47,67 +47,66 @@ export default function Hero() {
   };
 
   return (
-    <section className="relative overflow-hidden bg-gradient-to-b from-slate-900 via-slate-900 to-slate-950 text-white pt-12 pb-20 lg:pt-16 lg:pb-28">
+    <section className="relative overflow-hidden bg-gradient-to-br from-slate-950 via-slate-900 to-blue-950 text-white pt-12 pb-20 lg:pt-16 lg:pb-24">
       {/* Background glow effects */}
-      <div className="absolute top-0 left-1/2 -translate-x-1/2 w-full max-w-7xl h-96 bg-gradient-to-r from-blue-600/20 via-indigo-600/20 to-blue-500/10 blur-3xl pointer-events-none -z-10" />
+      <div className="absolute top-0 left-1/2 -translate-x-1/2 w-full max-w-7xl h-96 bg-gradient-to-r from-blue-600/20 via-indigo-600/15 to-emerald-500/10 blur-3xl pointer-events-none -z-10" />
       <div className="absolute -top-32 right-10 w-72 h-72 bg-blue-500/10 rounded-full blur-2xl pointer-events-none" />
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="grid lg:grid-cols-12 gap-12 lg:gap-8 items-center">
+        <div className="grid lg:grid-cols-12 gap-12 lg:gap-10 items-center">
           
           {/* Left Column: Value Proposition & Trust Badges */}
-          <div className="lg:col-span-7 space-y-8 text-center lg:text-left">
+          <div className="lg:col-span-7 space-y-7 text-center lg:text-left">
             
             {/* Top pill */}
-            <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-blue-500/10 border border-blue-400/25 text-blue-300 text-xs sm:text-sm font-medium backdrop-blur-sm">
+            <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-blue-500/15 border border-blue-400/30 text-blue-200 text-xs sm:text-sm font-medium backdrop-blur-sm">
               <Sparkles className="w-4 h-4 text-amber-400" />
-              <span>India&apos;s Trusted Corporate Advisory &bull; Mohali &bull; Pan-India</span>
+              <span>Private CS &amp; CA Corporate Advisory &bull; Tricity &amp; Pan-India</span>
             </div>
 
             {/* Main Headline */}
-            <h1 className="text-3xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight text-white leading-[1.15]">
-              Register Your Company in India in{" "}
-              <span className="text-transparent bg-clip-text bg-gradient-to-r from-blue-400 via-indigo-300 to-cyan-300">
-                7–10 Days
+            <h1 className="text-3xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight text-white leading-[1.12]">
+              Launch &amp; Scale Your Company in{" "}
+              <span className="text-transparent bg-clip-text bg-gradient-to-r from-blue-300 via-cyan-200 to-emerald-300">
+                7–10 Working Days
               </span>
             </h1>
 
             {/* Subtitle */}
             <p className="text-base sm:text-lg text-slate-300 max-w-2xl mx-auto lg:mx-0 font-normal leading-relaxed">
-              End-to-end online business incorporation and secretarial advisory managed by{" "}
-              <strong className="text-white font-semibold">experienced Company Secretaries &amp; CAs</strong>. 
-              From entity structuring and name reservation to complete corporate setup and compliance—hassle-free.
+              100% online business incorporation, secretarial compliance, and trademark advisory led by experienced{" "}
+              <strong className="text-white font-semibold">Company Secretaries &amp; Chartered Accountants</strong>—with zero physical visits required.
             </p>
 
             {/* Feature Highlights Grid */}
-            <div className="grid grid-cols-2 sm:grid-cols-3 gap-3 pt-2 text-left">
-              <div className="bg-slate-800/60 backdrop-blur-sm border border-slate-700/60 p-3.5 rounded-xl">
-                <div className="flex items-center gap-2 text-emerald-400 font-semibold text-sm">
+            <div className="grid grid-cols-1 sm:grid-cols-3 gap-3 pt-1 text-left">
+              <div className="bg-white/5 backdrop-blur-sm border border-white/10 p-3.5 rounded-xl hover:bg-white/10 transition-colors">
+                <div className="flex items-center gap-2 text-emerald-300 font-semibold text-sm">
                   <CheckCircle2 className="w-4 h-4 shrink-0" />
                   <span>100% Online</span>
                 </div>
-                <p className="text-xs text-slate-400 mt-1">Zero physical visits required anywhere</p>
+                <p className="text-xs text-slate-400 mt-1">Paperless digital onboarding</p>
               </div>
 
-              <div className="bg-slate-800/60 backdrop-blur-sm border border-slate-700/60 p-3.5 rounded-xl">
-                <div className="flex items-center gap-2 text-emerald-400 font-semibold text-sm">
+              <div className="bg-white/5 backdrop-blur-sm border border-white/10 p-3.5 rounded-xl hover:bg-white/10 transition-colors">
+                <div className="flex items-center gap-2 text-blue-300 font-semibold text-sm">
                   <ShieldCheck className="w-4 h-4 shrink-0" />
-                  <span>MCA Compliant</span>
+                  <span>CS &amp; CA Guided</span>
                 </div>
-                <p className="text-xs text-slate-400 mt-1">CS-guided SPICe+ filing</p>
+                <p className="text-xs text-slate-400 mt-1">Dedicated Tricity &amp; India desk</p>
               </div>
 
-              <div className="bg-slate-800/60 backdrop-blur-sm border border-slate-700/60 p-3.5 rounded-xl col-span-2 sm:col-span-1">
-                <div className="flex items-center gap-2 text-emerald-400 font-semibold text-sm">
+              <div className="bg-white/5 backdrop-blur-sm border border-white/10 p-3.5 rounded-xl hover:bg-white/10 transition-colors">
+                <div className="flex items-center gap-2 text-amber-300 font-semibold text-sm">
                   <Zap className="w-4 h-4 shrink-0" />
-                  <span>Custom Quote</span>
+                  <span>Custom Proposal</span>
                 </div>
-                <p className="text-xs text-slate-400 mt-1">Tailored to your state & capital</p>
+                <p className="text-xs text-slate-400 mt-1">Tailored to state &amp; capital</p>
               </div>
             </div>
 
             {/* Social Proof / Trust Footprint */}
-            <div className="pt-2 flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-6 border-t border-slate-800/80">
+            <div className="pt-4 flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-6 border-t border-white/10">
               <div className="flex items-center gap-3">
                 <div className="flex -space-x-2">
                   <div className="w-9 h-9 rounded-full bg-blue-600 border-2 border-slate-900 flex items-center justify-center text-xs font-bold">AK</div>

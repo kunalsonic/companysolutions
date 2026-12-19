@@ -55,9 +55,9 @@ export default function Navbar() {
   };
 
   return (
-    <header className="w-full bg-white border-b border-slate-100 sticky top-0 z-50">
+    <header className="w-full bg-white/95 backdrop-blur-md border-b border-slate-200/80 sticky top-0 z-50">
       {/* Top Bar for Direct Contact & Office Details */}
-      <div className="bg-slate-900 text-slate-200 text-xs py-2 px-4 sm:px-6 lg:px-8 border-b border-slate-800">
+      <div className="bg-slate-950 text-slate-200 text-xs py-2 px-4 sm:px-6 lg:px-8 border-b border-slate-800">
         <div className="max-w-7xl mx-auto flex flex-col sm:flex-row justify-between items-center gap-2">
           <div className="flex items-center gap-4 flex-wrap justify-center sm:justify-start">
             <div className="flex items-center gap-1.5 text-slate-300">

@@ -23,7 +23,7 @@ export default function TrustBar() {
     {
       icon: Headphones,
       value: "Dedicated CS",
-      label: "Personal Legal Manager",
+      label: "Personal Advisor",
       subtext: "One-on-one direct phone support",
     },
   ];
@@ -31,16 +31,16 @@ export default function TrustBar() {
   return (
     <section className="bg-slate-50 border-y border-slate-200 py-10">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="grid grid-cols-2 md:grid-cols-4 gap-6 lg:gap-8">
+        <div className="grid grid-cols-2 md:grid-cols-4 gap-5 lg:gap-6">
           {stats.map((stat, index) => {
             const Icon = stat.icon;
             return (
               <div
                 key={index}
-                className="bg-white p-5 rounded-2xl border border-slate-200/80 shadow-sm hover:shadow-md transition-shadow flex items-start gap-4"
+                className="bg-white p-5 rounded-2xl border border-slate-200/90 shadow-sm hover:shadow-md hover:border-blue-200 transition-all flex items-start gap-4"
               >
-                <div className="w-12 h-12 rounded-xl bg-blue-50 text-blue-600 flex items-center justify-center shrink-0">
-                  <Icon className="w-6 h-6" />
+                <div className="w-11 h-11 rounded-xl bg-blue-50 text-blue-700 flex items-center justify-center shrink-0">
+                  <Icon className="w-5 h-5" />
                 </div>
                 <div>
                   <div className="text-xl sm:text-2xl font-extrabold text-slate-900 tracking-tight">

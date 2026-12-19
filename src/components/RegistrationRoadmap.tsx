@@ -41,30 +41,30 @@ export default function RegistrationRoadmap() {
   ];
 
   return (
-    <section id="process" className="py-20 bg-slate-900 text-white relative overflow-hidden">
+    <section id="process" className="py-20 bg-slate-950 text-white relative overflow-hidden">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         
         {/* Header */}
         <div className="text-center max-w-3xl mx-auto space-y-4">
-          <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-blue-500/10 border border-blue-400/20 text-blue-400 text-xs font-semibold uppercase tracking-wider">
+          <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-blue-500/15 border border-blue-400/25 text-blue-300 text-xs font-semibold uppercase tracking-wider">
             Clear, Transparent Timeline
           </div>
           <h2 className="text-3xl sm:text-4xl font-extrabold tracking-tight text-white">
-            How Company Registration Works in 4 Steps
+            From Idea to Incorporated Company in 4 Steps
           </h2>
           <p className="text-base text-slate-400">
-            From initial name search to receiving your Certificate of Incorporation, our experienced advisors handle 100% of the government compliance.
+            From initial name search to final incorporation approval, our experienced advisors handle 100% of the documentation and filing process.
           </p>
         </div>
 
         {/* Roadmap Grid */}
-        <div className="mt-16 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 relative">
+        <div className="mt-14 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 relative">
           {steps.map((item, index) => {
             const Icon = item.icon;
             return (
               <div
                 key={index}
-                className="bg-slate-800/80 backdrop-blur-sm border border-slate-700/80 rounded-3xl p-6 relative flex flex-col justify-between hover:border-blue-500/50 transition-all group"
+                className="bg-white/5 backdrop-blur-sm border border-white/10 rounded-3xl p-6 relative flex flex-col justify-between hover:border-blue-400/50 hover:bg-white/[0.07] transition-all group"
               >
                 {/* Top Step Number Badge */}
                 <div>
